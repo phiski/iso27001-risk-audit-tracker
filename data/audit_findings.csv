@@ -1,0 +1,5 @@
+finding_id,audit_type,iso_control,description,corrective_action,due_date,status
+AUD-101,Internes Audit,A.5.15,Admin-Konten ohne Zwei-Faktor-Authentifizierung,MFA für alle privilegierten Konten aktivieren,2026-12-15,OPEN
+AUD-102,Externes Überwachungsaudit,A.8.13,Wiederherstellungstest der Backups nicht dokumentiert,Quartalsweisen Restore-Test protokollieren,2027-01-31,IN_PROGRESS
+AUD-103,Internes Audit,A.5.1,Informationssicherheitsleitlinie nicht von allen Mitarbeitenden bestätigt,Digitale Lesebestätigung im Intranet einführen,2026-12-20,OPEN
+AUD-104,Internes Audit,A.8.8,Patch-Zyklus für kritische Server überschreitet 14 Tage,Automatisiertes Patch-Management einrichten,2027-02-15,CLOSED

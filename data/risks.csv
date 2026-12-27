@@ -1,0 +1,6 @@
+risk_id,asset,threat,iso_control,likelihood,impact,owner,status
+RSK-001,Kundendatenbank,Unbefugter Zugriff durch fehlende MFA,A.5.15 Zugriffskontrolle,4,5,IT-Betrieb,OPEN
+RSK-002,ERP-Server,Datenverlust nach Ransomware-Angriff,A.8.13 Datensicherung,3,5,Infrastruktur-Team,IN_PROGRESS
+RSK-003,Mitarbeiter-Laptops,Diebstahl unverschlüsselter Endgeräte,A.8.1 Endgeräte der Benutzer,2,4,Client-Management,MITIGATED
+RSK-004,Web-Applikationen,Ausnutzung bekannter Software-Schwachstellen,A.8.8 Technisches Schwachstellenmanagement,4,4,App-Development,OPEN
+RSK-005,Lieferanten-Schnittstelle,Verzögerte Meldung von Sicherheitsvorfällen,A.5.24 Planung des Vorfallmanagements,3,3,Vendor-Management,OPEN
